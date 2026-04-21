@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/yago/Documents/engineering/programming/cpp/opengl/triangle/build",
+  "command": "/nix/store/vdn3b0f2hg108axhzsk9sw69ljlmhzsm-clang-wrapper-22.1.2/bin/clang++  -isystem /nix/store/a4f2nkikh30hflw5g8wrhz6rmjh26r5f-glfw-3.4/include  -o CMakeFiles/my_opengl_triangle.dir/src/main.cpp.o -c /home/yago/Documents/engineering/programming/cpp/opengl/triangle/src/main.cpp",
+  "file": "/home/yago/Documents/engineering/programming/cpp/opengl/triangle/src/main.cpp",
+  "output": "CMakeFiles/my_opengl_triangle.dir/src/main.cpp.o"
+}
+]

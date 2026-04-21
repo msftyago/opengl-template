@@ -1,0 +1,3 @@
+/home/yago/Documents/engineering/programming/cpp/opengl/triangle/build/CMakeFiles/my_opengl_triangle.dir
+/home/yago/Documents/engineering/programming/cpp/opengl/triangle/build/CMakeFiles/edit_cache.dir
+/home/yago/Documents/engineering/programming/cpp/opengl/triangle/build/CMakeFiles/rebuild_cache.dir
